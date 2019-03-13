@@ -37,7 +37,7 @@ PrepMaster will use SuperMemo algorithm to make sure students retain their knowl
 * Keeping statistics
 	* Individual Correct / False statistics for students.
 	* Leaderboards for ranking best students.
-* Timing the particular questions for helping individual students to remember the words they had problems with in the past using the SuperMemo reminding algorithm.
+* Timing the particular questions for helping individual students to remember the words they've had problems with in the past using the SuperMemo reminding algorithm.
 * (Optional) Real-time quiz for students with teacher preparing the questions and deciding the start/end times.
 * (Optional) Dictionary functionality.
 
