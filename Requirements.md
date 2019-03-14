@@ -40,10 +40,11 @@ PrepMaster will use SuperMemo algorithm to make sure students retain their knowl
 In our school, Preparatory School is comprised of 4 sections (A1, A2, B1, B2) and each section is comprised of 8 weeks. Each week has a number of words that a student must learn. These words later show up in quizzes and exams.
 
 
-## UML Use Case Diagram (Model) 
-**Will be uploaded 14/03/2019.**
+## UML Use Case Diagram
+![UML Use Case Diagram](uml.png "UML Use Case Diagram")
 
-##UI Sketches
+## UI Sketches
+
 ![UI Sketches](ui.png "PrepMaster UI")
 
 
