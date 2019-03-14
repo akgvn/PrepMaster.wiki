@@ -1,24 +1,18 @@
 # Iteration 1: Requirements
 
-Due: 2019/03/15
+## Team Squadroid Members:
+* Abdulkerim Güven (201711033)
+* Vural Can Şişman (201611055)
+* Mustafa Kayhan Arıcan (201611004)
+* Mustafa İpek (201611031)
 
 ## Table of Contents:
-* Team Info
 * Vision Statement
 * Domain Analysis
 * UML Use Case Diagram
 * Key Use Cases
 * UI Sketches
 * Architecture
-
-## Team Info
-**Team Name:** Squadroid
-
-**Members:**
-* Abdulkerim Güven (201711033)
-* Vural Can Şişman (201611055)
-* Mustafa Kayhan Arıcan (201611004)
-* Mustafa İpek (201611031)
 
 ## Vision Statement
 
