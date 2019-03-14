@@ -1,18 +1,19 @@
 # Iteration 1: Requirements
 
-## Team Squadroid Members:
+## Table of Contents:
+* [Team Squadroid Members](https://github.com/akgvn/PrepMaster/wiki/Requirements#team-squadroid)
+* [Vision Statement](https://github.com/akgvn/PrepMaster/wiki/Requirements#vision-statement)
+* [Domain Analysis](https://github.com/akgvn/PrepMaster/wiki/Requirements#domain-analysis)
+* [UML Use Case Diagram](https://github.com/akgvn/PrepMaster/wiki/Requirements#uml-use-case-diagram)
+* [Key Use Cases](https://github.com/akgvn/PrepMaster/wiki/Requirements#key-use-cases)
+* [UI Sketches](https://github.com/akgvn/PrepMaster/wiki/Requirements#ui-sketches)
+* [Architectural Vision](https://github.com/akgvn/PrepMaster/wiki/Requirements#architectural-vision)
+
+## Team Squadroid:
 * Abdulkerim Güven (201711033)
 * Vural Can Şişman (201611055)
 * Mustafa Kayhan Arıcan (201611004)
 * Mustafa İpek (201611031)
-
-## Table of Contents:
-* Vision Statement
-* Domain Analysis
-* UML Use Case Diagram
-* Key Use Cases
-* UI Sketches
-* Architecture
 
 ## Vision Statement
 
