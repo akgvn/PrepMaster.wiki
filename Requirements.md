@@ -3,6 +3,7 @@
 ## Table of Contents:
 * [Team Squadroid Members](https://github.com/akgvn/PrepMaster/wiki/Requirements#team-squadroid)
 * [Vision Statement](https://github.com/akgvn/PrepMaster/wiki/Requirements#vision-statement)
+* [Feature List](https://github.com/akgvn/PrepMaster/wiki/Requirements#feature-list)
 * [Domain Analysis](https://github.com/akgvn/PrepMaster/wiki/Requirements#domain-analysis)
 * [UML Use Case Diagram](https://github.com/akgvn/PrepMaster/wiki/Requirements#uml-use-case-diagram)
 * [Key Use Cases](https://github.com/akgvn/PrepMaster/wiki/Requirements#key-use-cases)
