@@ -1,3 +1,3 @@
 Will be filled later.
 
-![UML](main.svg "PrepMaster Classes")
+![UML](Main.svg "PrepMaster Classes")
