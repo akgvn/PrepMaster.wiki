@@ -53,8 +53,6 @@ In our school, Preparatory School is comprised of 4 sections (A1, A2, B1, B2) an
 
 ![UI Sketches](ui.png "PrepMaster UI")
 
-# TO BE UPDATED SOON
-
 ## Key Use-Cases
 ### Practicing English Words
 1. User launches the app and logs in.
@@ -66,5 +64,13 @@ In our school, Preparatory School is comprised of 4 sections (A1, A2, B1, B2) an
 7. App checks correctness of the answer.
 8. Correctness info gets logged to the database.
 9. Reminding algorithm calculates when to remind the user for studying a particular word.
+
+### Checking Statistics
+1. User taps the profile page button.
+2. User selects the statistics option.
+3. Statistics page displays user's correctness rate.
+4. User can select the leaderboards tab and see the best learners using the PrepMaster app.
+
+# TO BE UPDATED SOON
 
 ## Architectural Vision
