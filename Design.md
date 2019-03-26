@@ -1,3 +1,3 @@
 Will be filled later.
 
-![UML](Main.svg "PrepMaster Classes")
+![UML Class Diagram](UMLClassDforAndroid.svg "PrepMaster Class Diagram for Android Frontend")

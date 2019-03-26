@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="965.51904296875" height="686">
+<defs/>
+<g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="359" y="39" width="207" height="63" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="352" y="32" width="207" height="63"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 352 32 L 559 32 L 559 95 L 352 95 L 352 32 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 352 57 L 559 57" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 352 67 L 559 67" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="397.339599609375" y="51.5">AppCompactActivity</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="23" y="47" width="150.27978515625" height="220" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="16" y="40" width="150.27978515625" height="220"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 40 L 166.27978515625 40 L 166.27978515625 260 L 16 260 L 16 40 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 65 L 166.27978515625 65" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 208 L 166.27978515625 208" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="47.074462890625" y="59.5">ActivityPractise</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="82.5">-btn_back: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="97.5">-txt_question: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="112.5">-btn_ans1: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="127.5">-btn_ans2: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="142.5">-btn_ans3: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="157.5">-btn_ans4: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="172.5">-btn_pass: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="187.5">-btn_statistic: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="202.5">-btn_main: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="225.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="240.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="255.5">+show(): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 167 132 L 351 88" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 333.1900360427164 100.91530812022145 L 351 88 L 329.27395176019445 84.53895566603902"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 333.1900360427164 100.91530812022145 L 351 88 L 329.27395176019445 84.53895566603902 L 333.1900360427164 100.91530812022145" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="23" y="311" width="152" height="152" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="16" y="304" width="152" height="152"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 304 L 168 304 L 168 456 L 16 456 L 16 304 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 329 L 168 329" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 16 397 L 168 397" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="55.510498046875" y="323.5">ActivityLogin</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="346.5">-userName: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="361.5">-password: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="376.5">-login_button: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="391.5">-resgister_button: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="414.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="21" y="429.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 169 309 L 304 184 L 414 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 403.387898155892 115.27130754386636 L 414 96 L 392.8692385767896 102.12298306998835"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 403.387898155892 115.27130754386636 L 414 96 L 392.8692385767896 102.12298306998835 L 403.387898155892 115.27130754386636" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="535" y="559" width="150.27978515625" height="88" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="528" y="552" width="150.27978515625" height="88"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 528 552 L 678.27978515625 552 L 678.27978515625 640 L 528 640 L 528 552 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 528 577 L 678.27978515625 577" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 528 600 L 678.27978515625 600" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="560.153564453125" y="571.5">ActivityOptions</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="533" y="594.5">-btn_back: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="533" y="617.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="533" y="632.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 591 551 L 464 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 477.5734378843418 113.31363000644046 L 464 96 L 461.3552847875235 117.8404551565414"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 477.5734378843418 113.31363000644046 L 464 96 L 461.3552847875235 117.8404551565414 L 477.5734378843418 113.31363000644046" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="607" y="383" width="150.27978515625" height="100" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="600" y="376" width="150.27978515625" height="100"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 600 376 L 750.27978515625 376 L 750.27978515625 476 L 600 476 L 600 376 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 600 401 L 750.27978515625 401" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 600 439 L 750.27978515625 439" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="631.798095703125" y="395.5">ActivityStatistic</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="605" y="418.5">-mine: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="605" y="433.5">-all: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="605" y="456.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="605" y="471.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 644 375 L 475 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 492.73150118092906 109.02282096439599 L 475 96 L 478.32953971154944 117.74658973975494"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 492.73150118092906 109.02282096439599 L 475 96 L 478.32953971154944 117.74658973975494 L 492.73150118092906 109.02282096439599" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="791" y="159" width="155.44921875" height="145" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="784" y="152" width="155.44921875" height="145"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 784 152 L 939.44921875 152 L 939.44921875 297 L 784 297 L 784 152 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 784 177 L 939.44921875 177" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 784 260 L 939.44921875 260" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="822.715087890625" y="171.5">ActivityProfile</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="194.5">-btn_back: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="209.5">-text_name: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="224.5">-text_cour: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="239.5">-btn_statistic: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="254.5">-btn_option: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="277.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="789" y="292.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 862 151 L 864 64 L 560 63" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 580.352933795454 54.64786937854379 L 560 63 L 580.2975457035939 71.48584930401887"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 580.352933795454 54.64786937854379 L 560 63 L 580.2975457035939 71.48584930401887 L 580.352933795454 54.64786937854379" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="335" y="319" width="160" height="160" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="328" y="312" width="160" height="160"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 328 312 L 488 312 L 488 472 L 328 472 L 328 312 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 328 337 L 488 337" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 328 420 L 488 420" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="373.325927734375" y="331.5">ActivityMain</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="354.5">-btn_profile: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="369.5">+btn_options: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="384.5">+btn_start: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="399.5">+btn_category1: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="414.5">+btn_category2: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="437.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="333" y="452.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 420 311 L 450 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 455.52937130751224 117.293803158282 L 450 96 L 438.85286333676754 114.96684855771296"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 455.52937130751224 117.293803158282 L 450 96 L 438.85286333676754 114.96684855771296 L 455.52937130751224 117.293803158282" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="71" y="575" width="150.27978515625" height="130" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="64" y="568" width="150.27978515625" height="130"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 64 568 L 214.27978515625 568 L 214.27978515625 698 L 64 698 L 64 568 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 64 593 L 214.27978515625 593" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 64 661 L 214.27978515625 661" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="94.350830078125" y="587.5">ActivityRegister</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="610.5">-user_name: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="625.5">-password: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="640.5">-re_pass: TextView</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="655.5">-next_page: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="678.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="69" y="693.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 176 567 L 437 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 434.5123540879926 117.85890248426195 L 437 96 L 419.7843905305115 109.69754688234566"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 434.5123540879926 117.85890248426195 L 437 96 L 419.7843905305115 109.69754688234566 L 434.5123540879926 117.85890248426195" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#C0C0C0" stroke="none" x="767" y="431" width="201.51904296875" height="88" opacity="0.2"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<rect fill="#ffffff" stroke="none" x="760" y="424" width="201.51904296875" height="88"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 760 424 L 961.51904296875 424 L 961.51904296875 512 L 760 512 L 760 424 Z Z" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 760 449 L 961.51904296875 449" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 760 472 L 961.51904296875 472" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="bold" text-decoration="none" x="799.34912109375" y="443.5">ActivityProfileOptions</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="765" y="466.5">-btn_back: Button</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="765" y="489.5">+onCreate(Bundle): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="765" y="504.5">+onClick(View): void</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 815 423 L 488 96" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="#FFFFFF" stroke="none" d="M 508.3253497152483 104.41903551203197 L 488 96 L 496.419035512032 116.32534971524831"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 508.3253497152483 104.41903551203197 L 488 96 L 496.419035512032 116.32534971524831 L 508.3253497152483 104.41903551203197" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 861 298 L 860 423" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 855.8719157394278 412.8039752678989 L 860 423 L 864.2906818552543 412.87132539682557" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="870.75" y="346.5">+intent</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 795 298 L 768 328 L 723 375" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 726.9876478921751 364.74823604017183 L 723 375 L 733.0687846806596 370.57060105042297" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="745.5" y="315.5">+intent</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 106 457 L 127 567" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 120.95942829889907 557.8069867005503 L 127 567 L 129.22911283148696 556.228228744329" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="122.5" y="526.5">+intent</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 327 330 L 167 208" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 177.63380464252626 210.81464008793074 L 167 208 L 172.528984279768 217.50948646531864" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="217.5" y="286.5">+intent</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 489 362 L 783 253" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 774.934475280676 260.4797935133246 L 783 253 L 772.0078000619912 252.5858254922852" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="641.5" y="290.5">+intent</text>
+</g>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 327 389 L 169 383" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 179.3150950631822 379.1791605846995 L 169 383 L 178.99561512814387 387.5921322073762" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 485 473 L 560 551" stroke-miterlimit="10" stroke-dasharray="3"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<path fill="none" stroke="#000000" d="M 549.9218018899201 546.592061382689 L 560 551 L 555.9905210615756 540.7567544868664" stroke-miterlimit="10"/>
+</g>
+<g transform="translate(-6,-22) scale(1,1)">
+<g>
+<path fill="none" stroke="none"/>
+<text fill="#000000" stroke="none" font-family="Arial" font-size="13px" font-style="normal" font-weight="normal" text-decoration="none" x="512.5" y="507.5">+intent</text>
+</g>
+</g>
+</g>
+</svg>
