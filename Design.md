@@ -71,6 +71,26 @@ In our school, Preparatory School is comprised of 4 sections (A1, A2, B1, B2) an
 3. Statistics page displays user's correctness rate.
 4. User can select the leaderboards tab and see the best learners using the PrepMaster app.
 
-# TO BE UPDATED SOON
-
 ## Architectural Vision
+
+PrepMaster will have an Android app and a server (for REST service and database). Android app will request needed study data from the server using REST API and server will respond by sending data in JSON format.
+
+### Android Frontend:
+- Java
+- Fast Android Networking library for requesting data from the server and listening for responses.
+- Google GSON library will be used to process data in JSON format.
+- Android Studio for development, Gradle for deployment.
+
+### Backend:
+- PHP 
+- PHP backend will listen for requests from the Android app using the REST API, will extract the requested data from the MySQL server, also doing calculations for SuperMemo algorithm if needed. It will send the response in JSON format.
+- PDO (PHP Data Objects) for database processing.
+- Deployed on a Apache server.
+
+### Database:
+- MySQL
+- Database will store the study material and each student's statistics.
+
+### Other Tools:
+- Git & Github for Source Control.
+- Android Studio, Sublime Text, Visual Studio Code for editing code.
