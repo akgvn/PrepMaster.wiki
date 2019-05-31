@@ -34,6 +34,8 @@ Android app will be the front-end software that which will show and ask question
 
 - MySQL database is the storage.
 
+![Subsystem Diagram](subdecom.svg "Subsystem Diagram")
+
 ## Hardware/software mapping
 
 - Android app will run on user devices.

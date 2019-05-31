@@ -67,11 +67,12 @@ PrepMaster will use SuperMemo algorithm to make sure students retain their knowl
 9. Reminding algorithm calculates when to remind the user for studying a particular word.
 
 ### Use case model
-![UML Use Case Diagram](uml.png "UML Use Case Diagram")
+![UML Use Case Diagram](usecasenew.jpeg "UML Use Case Diagram")
 
 ### Object model
-![UML Class Diagram](UMLClassDforAndroid.svg "PrepMaster Class Diagram for Android Frontend")
+![UML Class Diagram](cdnew.svg "PrepMaster Class Diagram for Android Frontend")
 ![Object Model for Questions](abstractobjectmodel.png "Object Model for Questions")
+![Subsystem Diagram](subdecom.svg "Subsystem Diagram")
 
 ### Dynamic model
 ![Sequence Diagram](Sequence.png "Sequence Diagram")

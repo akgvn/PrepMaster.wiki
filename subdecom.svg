@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="494px" preserveAspectRatio="none" style="width:1108px;height:494px;" version="1.1" viewBox="0 0 1108 494" width="1108px" zoomAndPan="magnify">
+    <defs>
+        <filter height="300%" id="frnn24co6kwy" width="300%" x="-1" y="-1">
+            <feGaussianBlur result="blurOut" stdDeviation="2.0" />
+            <feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0" />
+            <feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3" />
+            <feBlend in="SourceGraphic" in2="blurOut3" mode="normal" />
+        </filter>
+    </defs>
+    <g>
+        <text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="176" x="481" y="16.708">Subsystem Diagram</text>
+        <!--cluster Front-End-->
+        <polygon fill="#FFFFFF" filter="url(#frnn24co6kwy)" points="22,44.9531,105,44.9531,112,67.25,297,67.25,297,148.9531,22,148.9531,22,44.9531" style="stroke: #000000; stroke-width: 1.5;" />
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="112" y1="67.25" y2="67.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="77" x="26" y="59.9482">Front-End</text>
+        <!--cluster Back-->
+        <polygon fill="#FFFFFF" filter="url(#frnn24co6kwy)" points="419,53.4531,533,53.4531,540,75.75,758,75.75,758,378.9531,419,378.9531,419,53.4531" style="stroke: #000000; stroke-width: 1.5;" />
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="419" x2="540" y1="75.75" y2="75.75" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="423" y="68.4482">PHP Back end</text>
+        <!--cluster DB-->
+        <path d="M790,262.9531 C790,252.9531 943,252.9531 943,252.9531 C943,252.9531 1096,252.9531 1096,262.9531 L1096,472.9531 C1096,482.9531 943,482.9531 943,482.9531 C943,482.9531 790,482.9531 790,472.9531 L790,262.9531 " fill="#FFFFFF" filter="url(#frnn24co6kwy)" style="stroke: #000000; stroke-width: 1.5;" />
+        <path d="M790,262.9531 C790,272.9531 943,272.9531 943,272.9531 C943,272.9531 1096,272.9531 1096,262.9531 " fill="none" style="stroke: #000000; stroke-width: 1.5;" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="131" x="877.5" y="287.9482">MySQL Database</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="945.5" y="304.2451" />
+        <!--entity GUI-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="52.5938" style="stroke: #A80036; stroke-width: 1.5;" width="109" x="38.5" y="79.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="33.5" y="84.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="33.5" y="122.5469" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="89" x="48.5" y="102.9482">Graphic User</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="60" x="48.5" y="119.2451">Interface</text>
+        <!--entity DM-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="98" x="183" y="88.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="178" y="93.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="178" y="114.75" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="78" x="193" y="111.4482">Data Model</text>
+        <!--entity Internet-->
+        <path d="M325.3988,93.2791 C327.9638,87.2424 331.934,86.6617 336.7765,90.7096 C340.2724,85.9053 345.434,84.7738 348.4051,91.2506 C350.2201,85.8854 354.7807,85.6601 358.2423,89.4887 C361.801,85.461 367.5415,85.1312 369.4392,91.3108 C372.8776,86.5376 377.2059,85.389 380.7597,91.1871 C385.2738,85.7138 388.7886,86.2542 392.0842,92.377 C401.1733,95.0049 404.5441,99.3364 399.4225,108.4517 C405.1203,115.3914 400.8494,122.6649 392.9515,123.9154 C390.8116,129.3553 386.8219,130.874 382.1207,126.8453 C378.9415,132.4539 374.5858,133.1871 370.0572,128.413 C368.5309,134.5367 364.476,137.2376 358.7206,133.073 C353.5438,137.1116 349.8058,134.8804 348.6306,129.0017 C343.2901,133.4332 338.7708,133.0499 335.9358,126.1857 C331.8968,129.7678 327.7822,128.4824 326.1123,123.476 C317.5685,119.849 316.8125,113.0245 322.9753,106.655 C316.7885,100.8806 317.2846,96.4624 325.3988,93.2791 " fill="#FFFFFF" style="stroke: #000000; stroke-width: 1.5;" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="54" x="331" y="111.4482">Internet</text>
+        <!--entity BL-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="124" x="435" y="88.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="430" y="93.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="430" y="114.75" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="104" x="445" y="111.4482">Business Logic</text>
+        <!--entity QG-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="157" x="584.5" y="192.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="579.5" y="197.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="579.5" y="219.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="137" x="594.5" y="215.9482">Question Generator</text>
+        <!--entity Lead-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="107" x="442.5" y="192.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="437.5" y="197.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="437.5" y="219.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="87" x="452.5" y="215.9482">Leaderboard</text>
+        <!--entity SM2-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="147" x="594.5" y="88.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="589.5" y="93.4531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="589.5" y="114.75" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="127" x="604.5" y="111.4482">Spaced Repetition</text>
+        <!--entity DA-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="610" y="326.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="605" y="331.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="605" y="353.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="620" y="349.9482">Data Access</text>
+        <!--entity User data-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="86" x="833" y="326.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="828" y="331.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="828" y="353.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="66" x="843" y="349.9482">User data</text>
+        <!--entity Question data-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="117" x="954.5" y="326.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="949.5" y="331.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="949.5" y="353.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="97" x="964.5" y="349.9482">Question data</text>
+        <!--entity Word data-->
+        <rect fill="#FEFECE" filter="url(#frnn24co6kwy)" height="36.2969" style="stroke: #A80036; stroke-width: 1.5;" width="90" x="833" y="422.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="828" y="427.9531" />
+        <rect fill="#FEFECE" height="5" style="stroke: #A80036; stroke-width: 1.5;" width="10" x="828" y="449.25" />
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="70" x="843" y="445.9482">Word data</text>
+        <!--link GUI to DM-->
+        <path d="M152.807,106.4531 C161.102,106.4531 169.398,106.4531 177.693,106.4531 " fill="none" id="GUI-DM" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="182.858,106.4531,173.858,102.4531,177.858,106.4531,173.858,110.4531,182.858,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="147.568,106.4531,156.568,110.4531,152.568,106.4531,156.568,102.4531,147.568,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link DM to Internet-->
+        <path d="M281.219,106.4531 C291.009,106.4531 300.8,106.4531 310.59,106.4531 " fill="none" id="DM-Internet" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="315.71,106.4531,306.71,102.4531,310.71,106.4531,306.71,110.4531,315.71,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link Internet to BL-->
+        <path d="M405.25,106.4531 C413.438,106.4531 421.625,106.4531 429.813,106.4531 " fill="none" id="Internet-BL" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="434.911,106.4531,425.911,102.4531,429.911,106.4531,425.911,110.4531,434.911,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="400.08,106.4531,409.08,110.4531,405.08,106.4531,409.08,102.4531,400.08,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link SM2 to QG-->
+        <path d="M667.152,124.8411 C666.227,143.8031 664.756,173.9611 663.836,192.8221 " fill="none" id="SM2-QG" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" />
+        <!--link BL to QG-->
+        <path d="M524.76,124.6461 C540.149,134.1731 559.629,146.2261 577,156.9531 C594.732,167.9031 614.532,180.1061 630.659,190.0411 " fill="none" id="BL-QG" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="635.106,192.7801,629.5397,184.6551,630.8484,190.1584,625.3451,191.4671,635.106,192.7801" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link BL to Lead-->
+        <path d="M496.83,124.8411 C496.661,142.1741 496.401,168.8601 496.217,187.7231 " fill="none" id="BL-Lead" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="496.167,192.8221,500.2542,183.8614,496.2156,187.8224,492.2546,183.7837,496.167,192.8221" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link BL to SM2-->
+        <path d="M559.121,106.4531 C569.141,106.4531 579.162,106.4531 589.182,106.4531 " fill="none" id="BL-SM2" style="stroke: #A80036; stroke-width: 1.0;" />
+        <polygon fill="#A80036" points="594.422,106.4531,585.422,102.4531,589.422,106.4531,585.422,110.4531,594.422,106.4531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link QG to DA-->
+        <path d="M663,229.2101 C663,254.5071 663,301.3921 663,326.6921 " fill="none" id="QG-DA" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" />
+        <!--link DA to DB-->
+        <path d="M716.262,344.9531 C729.7785,344.9531 743.295,344.9531 756.8115,344.9531 C763.5698,344.9531 770.328,344.9531 777.0863,344.9531 C780.4654,344.9531 783.8445,344.9531 787.2236,344.9531 C788.0684,344.9531 788.9132,344.9531 789.758,344.9531 " fill="none" id="DA-DB" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" />
+        <polygon fill="#A80036" points="789.758,344.9531,780.758,340.9531,784.758,344.9531,780.758,348.9531,789.758,344.9531" style="stroke: #A80036; stroke-width: 1.0;" />
+        <!--link Lead to DA-->
+        <path d="M517.832,229.2101 C549.926,254.5771 609.482,301.6511 641.427,326.9011 " fill="none" id="Lead-DA" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;" />
+        <!--link User data to Question data-->
+        <!--link User data to Word data-->
+        <!--
+@startuml
+title Subsystem Diagram
+
+package "Front-End" {
+    component [Graphic User\nInterface] as GUI
+    component [Data Model] as DM
+}
+
+cloud Internet {
+}
+ 
+package "PHP Back end" as Back {
+    component [Business Logic] as BL
+    component [Question Generator] as QG
+    component [Leaderboard] as Lead
+    component [Spaced Repetition] as SM2
+    component [Data Access] as DA
+} 
+
+database "MySQL Database\n" as DB {
+    [User data]
+    [Question data]
+    [Word data]
+}
+
+GUI <-> DM
+DM -right-> Internet
+Internet <-right-> BL
+SM2 .. QG
+BL -> QG
+BL -down-> Lead
+BL -> SM2
+QG .. DA
+DA .-right-.> DB
+Lead .. DA
+@enduml
+
+PlantUML version 1.2019.07beta1(Unknown compile time)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.7.0_25-b15
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+-->
+    </g>
+</svg>
+
