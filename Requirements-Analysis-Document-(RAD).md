@@ -75,6 +75,7 @@ PrepMaster will use SuperMemo algorithm to make sure students retain their knowl
 ![Subsystem Diagram](subdecom.svg "Subsystem Diagram")
 
 ### Dynamic model
+Sequence diagram for Practicing Words
 ![Sequence Diagram](Sequence.png "Sequence Diagram")
 
 ### User interface—navigational paths and screen mock-ups
