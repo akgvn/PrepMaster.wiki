@@ -10,4 +10,6 @@ Iteration 4 (2019/04/22): See [SDD](https://github.com/akgvn/PrepMaster/wiki/Sys
 
 ## Group Members
 
-![Group members](https://www.dropbox.com/s/rqs5j4urhbipovd/group_members.png?dl=0)
+![Group members](group_members.png)
+
+*From left to right: Abdulkerim, Kayhan, Vural, Mustafa, Merve*
